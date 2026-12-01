@@ -2,8 +2,8 @@
 layout: default
 title: 安装与配置 API
 kicker: 第 2 章 · 基础设置
-description: 安装 PaperPiggy，分清检索引擎、检索摘要和对话模型，再配置 SiliconFlow 云端检索。
-last_reviewed: 2026-11-01
+description: 安装 PaperPiggy，分清检索引擎、检索摘要和 Agent 模型，再配置 SiliconFlow 云端检索。
+last_reviewed: 2026-12-01
 ---
 
 ## 下载与安装
@@ -22,15 +22,15 @@ PaperPiggy 的应用、索引、模型和 Agent 工作区会集中在同一套�
 
 ## 配置检索所需的 API
 
-PaperPiggy 的检索不只是把问题发给一个聊天模型。它还需要：
+PaperPiggy 的检索不是把问题直接发给聊天模型，而是区分以下几类能力：
 
 - **嵌入模型**：把问题和文献转换成可比较的语义向量；
 - **重排模型**：把候选结果重新排序，提高相关性；
-- **大语言模型**：用于检索摘要、题录抽取或应用内对话；它和检索引擎不是同一项配置。
+- **大语言模型**：在应用内用于检索摘要和文件夹模式的题录抽取，与检索引擎分开配置；研究问答和写作则交给接入 MCP 的外部 AI Agent，由对应客户端决定所用模型。
 
 SiliconFlow 云端检索同时提供嵌入和重排能力，当前可以免费调用。首次配置时选择“SiliconFlow 云端检索”。
 
-DeepSeek、Kimi 等大语言模型 API 可以用于聊天或其他生成任务，但它们通常不提供 PaperPiggy 所需的嵌入与重排接口，不能直接替换知识库检索引擎。
+DeepSeek、Kimi 等大语言模型 API 可以用于检索摘要或外部 Agent，但通常不提供 PaperPiggy 所需的嵌入与重排接口，不能直接替换知识库检索引擎。
 
 ## 申请硅基流动 Key
 
@@ -91,7 +91,6 @@ DeepSeek、Kimi 等大语言模型 API 可以用于聊天或其他生成任务�
 
 - SiliconFlow 云端检索；
 - 文件夹模式的题录抽取；
-- 应用内对话；
 - PaperPiggy 自动生成检索摘要（选择“复用检索引擎的 SiliconFlow Key”时）；
 - 其他使用免费模型的小功能。
 

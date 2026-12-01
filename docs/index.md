@@ -2,7 +2,7 @@
 layout: default
 title: 教程首页
 description: 从安装和 Zotero 建库开始，尽快连接 Agent，让它替你检索、深读、写作并维护知识库。
-last_reviewed: 2026-07-22
+last_reviewed: 2026-12-01
 ---
 
 <section class="hero">
@@ -11,7 +11,7 @@ last_reviewed: 2026-07-22
     <span><strong>PaperPiggy</strong><small>从零开始</small></span>
   </div>
   <h1><span class="hero-title-line">建好库，接上 Agent，</span><span class="hero-title-line">剩下的让 Agent 代劳。</span></h1>
-  <p>PaperPiggy 不只是一个搜索框。它把 Zotero 文库变成 AI 可以检索、精读和长期维护的研究知识库。你只需完成一次基础设置，之后大部分检索、深索、综述和维护工作都可以交给 Agent。</p>
+  <p>PaperPiggy 把 Zotero 文库变成 AI 可以检索、精读和长期维护的研究知识库。完成一次基础设置后，大部分检索、深索、综述和维护工作都可以交给 Agent。</p>
   <div class="hero-actions">
     <a class="button" href="{{ '/quick-start/' | relative_url }}">10 分钟完成基础设置</a>
     <a class="button ghost" href="{{ '/agent/' | relative_url }}">先认识 Agent</a>
@@ -19,7 +19,7 @@ last_reviewed: 2026-07-22
 </section>
 
 <div class="definition">
-  <b>什么是 Agent？</b> 它是能够自己调用工具、连续完成多步任务的 AI 助手。普通聊天只能回答你眼前的问题；Agent 可以先检查知识库，再检索文献、读取原文、核对引文、整理成果，并把有价值的内容写回综述库。
+  <b>什么是 Agent？</b> 它是能够自己调用工具、连续完成多步任务的 AI 助手。普通聊天只能回答眼前的问题；Agent 可以先检查知识库，再检索文献、读取原文、核对引文、整理成果，并把有价值的内容写回综述库。
 </div>
 
 ## 推荐学习顺序
@@ -27,7 +27,7 @@ last_reviewed: 2026-07-22
 第一次使用时，按下面的顺序完成基础设置：
 
 <div class="journey">
-  <a href="{{ '/install/' | relative_url }}"><strong>安装 PaperPiggy，选择检索方式</strong><span>分清检索引擎、检索摘要和对话模型，再配置 SiliconFlow 云端检索。</span></a>
+  <a href="{{ '/install/' | relative_url }}"><strong>安装 PaperPiggy，选择检索方式</strong><span>分清检索引擎、检索摘要和 Agent 模型，再配置 SiliconFlow 云端检索。</span></a>
   <a href="{{ '/library/' | relative_url }}"><strong>连接 Zotero，建立第一版索引</strong><span>先让题录和语义检索可用，不必等待整库深索完成。</span></a>
   <a href="{{ '/agent/' | relative_url }}"><strong>把知识库连接给 Agent</strong><span>在应用的 Agent 页复制接入命令，粘贴到 Claude Code、Codex 等客户端。</span></a>
   <a href="{{ '/search/' | relative_url }}"><strong>直接用自然语言布置研究任务</strong><span>让 Agent 自己检索、挑选文献、深读原文并核对证据。</span></a>
@@ -54,7 +54,7 @@ last_reviewed: 2026-07-22
 当基础主线已经跑通，再阅读：
 
 <div class="grid two">
-  <a class="card" href="{{ '/advanced/' | relative_url }}"><span class="number">进阶</span><strong>本地模式、文件夹模式与应用内对话</strong><span>用于离线检索、独立文件库和轻量问答等场景。</span></a>
+  <a class="card" href="{{ '/advanced/' | relative_url }}"><span class="number">进阶</span><strong>本地模式、文件夹模式、外观与检索内存</strong><span>用于离线检索、独立文件库、配色明暗与自动释放内存等设置。</span></a>
   <a class="card" href="{{ '/backup-faq/' | relative_url }}"><span class="number">维护</span><strong>备份、更新与排错</strong><span>保护研究成果，区分知识库更新、索引重建和应用升级。</span></a>
 </div>
 

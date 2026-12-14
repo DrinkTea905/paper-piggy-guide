@@ -19,7 +19,7 @@ last_reviewed: 2026-12-01
 </section>
 
 <div class="definition">
-  <b>什么是 Agent？</b> 它是能够自己调用工具、连续完成多步任务的 AI 助手。普通聊天只能回答眼前的问题；Agent 可以先检查知识库，再检索文献、读取原文、核对引文、整理成果，并把有价值的内容写回综述库。
+  <b>什么是 Agent？</b> 它是能够自己调用工具、连续完成多步任务的 AI 助手。普通聊天只能回答眼前的问题；Agent 可以先检查知识库，再检索文献、逐页读取原文、对照原文核实引注、整理成果，并把有价值的内容写回综述库。
 </div>
 
 ## 推荐学习顺序
@@ -45,7 +45,7 @@ last_reviewed: 2026-12-01
   <a class="card" href="{{ '/install/' | relative_url }}"><span class="number">02</span><strong>安装与配置 API</strong><span>申请 SiliconFlow Key，分清检索、摘要与 Agent 模型。</span></a>
   <a class="card" href="{{ '/library/' | relative_url }}"><span class="number">03</span><strong>连接 Zotero 建库</strong><span>理解题录、语义、深索和可选的检索摘要增强。</span></a>
   <a class="card" href="{{ '/agent/' | relative_url }}"><span class="number">04</span><strong>连接 Agent</strong><span>从应用里复制真实命令，完成第一次知识库调用。</span></a>
-  <a class="card" href="{{ '/search/' | relative_url }}"><span class="number">05</span><strong>用 Agent 开始研究</strong><span>从找文献到读原文、核论断和生成研究成果。</span></a>
+  <a class="card" href="{{ '/search/' | relative_url }}"><span class="number">05</span><strong>用 Agent 开始研究</strong><span>从找文献到逐页读原文、核实页码和生成研究成果。</span></a>
   <a class="card" href="{{ '/chat-wiki/' | relative_url }}"><span class="number">06</span><strong>让 Agent 维护知识库</strong><span>把一次性答案变成可积累、会更新的综述体系。</span></a>
 </div>
 

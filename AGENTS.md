@@ -19,11 +19,11 @@
 
 - `docs/index.md`：教程首页
 - `docs/quick-start.md`：10 分钟快速开始
-- `docs/install.md`：安装与首次设置
-- `docs/library.md`：连接文献与建立索引
-- `docs/search.md`：深索与全文检索
-- `docs/chat-wiki.md`：综述库与知识库维护
-- `docs/agent.md`：Agent 接入与研究工作流
+- `docs/install.md`：安装与配置 API
+- `docs/library.md`：连接 Zotero 建库
+- `docs/agent.md`：连接 Agent（含多工作空间与工作流体系）
+- `docs/search.md`：用 Agent 开始研究（含深读、交付工具链与写作工作流）
+- `docs/chat-wiki.md`：让 Agent 维护知识库（含综述库与三层空间维护）
 - `docs/advanced.md`：进阶设置（本地模式、文件夹模式、检索内存与外观）
-- `docs/backup-faq.md`：备份、更新和常见问题
-- `docs/assets/screenshots/`：公开截图
+- `docs/backup-faq.md`：备份、更新与排错
+- `docs/assets/`：页面样式、图标与公开截图

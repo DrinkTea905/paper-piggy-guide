@@ -2,7 +2,7 @@
 layout: default
 title: 教程首页
 description: 从安装和 Zotero 建库开始，尽快连接 Agent，让它替你检索、深读、写作并维护知识库。
-last_reviewed: 2026-12-01
+last_reviewed: 2026-12-25
 ---
 
 <section class="hero">
@@ -46,7 +46,7 @@ last_reviewed: 2026-12-01
   <a class="card" href="{{ '/library/' | relative_url }}"><span class="number">03</span><strong>连接 Zotero 建库</strong><span>理解题录、语义、深索和可选的检索摘要增强。</span></a>
   <a class="card" href="{{ '/agent/' | relative_url }}"><span class="number">04</span><strong>连接 Agent</strong><span>从应用里复制真实命令，完成第一次知识库调用。</span></a>
   <a class="card" href="{{ '/search/' | relative_url }}"><span class="number">05</span><strong>用 Agent 开始研究</strong><span>从找文献到逐页读原文、核实页码和生成研究成果。</span></a>
-  <a class="card" href="{{ '/chat-wiki/' | relative_url }}"><span class="number">06</span><strong>让 Agent 维护知识库</strong><span>把一次性答案变成可积累、会更新的综述体系。</span></a>
+  <a class="card" href="{{ '/chat-wiki/' | relative_url }}"><span class="number">06</span><strong>让 Agent 维护知识库</strong><span>维护可累积的综述体系、多空间记忆整理与凭据安全体检。</span></a>
 </div>
 
 ## 进阶部分

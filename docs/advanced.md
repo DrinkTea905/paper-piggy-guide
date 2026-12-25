@@ -3,7 +3,7 @@ layout: default
 title: 进阶设置
 kicker: 第 7 章 · 进阶
 description: 了解本地模式、文件夹模式、手动检索、检索内存自动释放与外观设置；基础主线跑通后再按需要选择。
-last_reviewed: 2026-12-06
+last_reviewed: 2026-12-25
 ---
 
 <div class="callout">
@@ -37,7 +37,7 @@ SiliconFlow 云端检索和本地模式生成的向量不兼容。更换检索�
 
 Zotero 是推荐的文献来源。没有使用 Zotero 时，可以用文件夹模式管理独立的全文文件。
 
-文件夹模式支持 PDF、EPUB、DOCX、Markdown 和 TXT，不支持 HTML。
+文件夹模式支持 PDF、EPUB、DOCX、Markdown 和 TXT，不支持 HTML。扫描时会自动跳过 `0_Agent*` 与按需新建的多工作空间目录 `spaces/`，不会把非学术空间或 Agent 资料误扫为文献。
 
 与 Zotero 模式相比，它的限制主要是：
 
